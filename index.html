@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de taxas e lucro da Cakto 2026 (Pix 0% + R$ 2,49)</title>
+<meta name="description" content="Calcule a taxa da Cakto no Pix e no cartão, a comissão de afiliado, o imposto e o lucro líquido por venda do seu infoproduto, com a tabela oficial conferida em dezembro de 2026.">
+<link rel="canonical" href="https://gabrielcardosodesa.github.io/calculadora-cakto-brasil/">
+<style>body{font-family:system-ui,sans-serif;max-width:600px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#222}label{display:block;margin:.8rem 0 .2rem}input,select{width:100%;padding:.5rem;font-size:1rem;box-sizing:border-box}#r{margin-top:1.2rem;padding:1rem;background:#f4f4f4;border-radius:8px}.g{font-size:1.5rem;font-weight:700}small{color:#555}footer{margin-top:2rem;font-size:.85rem;color:#555}</style></head><body>
+<h1>Calculadora de taxas e lucro da Cakto</h1>
+<p>Informe o preço do produto e seus custos para ver quanto sobra por venda aprovada.</p>
+<!-- espaço AdSense (sem script ativo) -->
+<label>Meio de pagamento<select id="meio"><option value="pix">Pix (0% + R$ 2,49)</option><option value="cartao">Cartão de crédito (4,99% + R$ 2,49)</option><option value="wallet">Apple Pay / Google Pay (8,99% + R$ 2,49)</option><option value="picpay">PicPay (6,99% + R$ 2,49)</option></select></label>
+<label>Preço de venda (R$)<input id="preco" type="number" step="0.01" value="97"></label>
+<label>Custo por venda, como ads ou ferramentas (R$)<input id="custo" type="number" step="0.01" value="0"></label>
+<label>Comissão de afiliado (% do preço)<input id="afiliado" type="number" step="0.1" value="0"></label>
+<label>Imposto (% do preço)<input id="imposto" type="number" step="0.1" value="0"></label>
+<label>Taxa de antecipação do cartão (%), conforme sua conta<input id="antec" type="number" step="0.1" value="0"></label>
+<label>Tarifa de saque (R$), veja na sua conta<input id="valsaque" type="number" step="0.01" value="0"></label>
+<label>Vendas por saque (0 para não considerar o saque)<input id="saque" type="number" step="1" value="0"></label>
+<div id="r"></div>
+<h2>Como a Cakto cobra</h2>
+<p>A Cakto não tem mensalidade nem taxa de adesão. Por venda aprovada, o Pix custa 0% mais R$ 2,49 (liberação em D+1) e o cartão de crédito, à vista ou em até 12x, custa 4,99% mais R$ 2,49 (liberação em até 15 dias, ou 2 dias com antecipação). Apple Pay e Google Pay custam 8,99% + R$ 2,49 e o PicPay 6,99% + R$ 2,49. Exemplo oficial: um produto de R$ 97 no Pix deixa R$ 94,51; no cartão, R$ 89,67.</p>
+<p><small>Boleto, saque, antecipação e reserva de segurança seguem a Política de Pagamentos e a sua conta; por isso são campos editáveis, sem valor fixo. Afiliado e imposto são calculados sobre o preço, como estimativa.</small></p>
+<footer>Ferramenta independente, sem ligação com a Cakto. Tabela conferida em 17/12/2026 em cakto.com.br/taxas; confira lá antes de precificar.</footer>
+<script src="app.js"></script></body></html>
